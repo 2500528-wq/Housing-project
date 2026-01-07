@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Ali Khan",
+      "cnic": "12345-6789012-3",
+      "booking": {
+        "id": "70f2741b-76f1-4f02-a1fc-9129fc36447f",
+        "plotId": "p10",
+        "price": 3500000,
+        "downpayment": 700000,
+        "balloon": 350000,
+        "monthly": 68056,
+        "months": 36
+      }
+    }
+  ],
+  "plots": [
+    {
+      "id": "p5",
+      "size": "5 Marla",
+      "price": 2000000,
+      "downpayment_pct": 0.2,
+      "balloon_pct": 0.1,
+      "months": 36
+    },
+    {
+      "id": "p10",
+      "size": "10 Marla",
+      "price": 3500000,
+      "downpayment_pct": 0.2,
+      "balloon_pct": 0.1,
+      "months": 36
+    }
+  ],
+  "payments": [
+    {
+      "id": "d9ed2dd3-2787-488b-b19b-b72d7d035b18",
+      "userId": "u1",
+      "amount": 400000
+    },
+    {
+      "id": "745c3c5a-802e-4444-b555-43020643d063",
+      "userId": "u1",
+      "amount": 38889
+    },
+    {
+      "id": "e3c51712-828d-40cc-a48c-a84a9b7cbfcc",
+      "userId": "u1",
+      "amount": 200000
+    }
+  ],
+  "challans": [
+    {
+      "id": "32898ddf-3e32-4a41-87b8-a4129acc0517",
+      "userId": "u1",
+      "type": "downpayment",
+      "amount": 400000,
+      "status": "paid"
+    },
+    {
+      "id": "3d61a26e-1c1d-4325-9e71-95601648be6a",
+      "userId": "u1",
+      "type": "installment",
+      "amount": 38889,
+      "status": "paid"
+    },
+    {
+      "id": "9c9c3b69-ce00-4e04-9813-8470f86ce324",
+      "userId": "u1",
+      "type": "balloon",
+      "amount": 200000,
+      "status": "paid"
+    }
+  ]
+}
